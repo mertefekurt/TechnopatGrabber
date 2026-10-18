@@ -1,14 +1,12 @@
-# Technopat Grabber
+# Technopatgrabber
 
-![Technopat Grabber cover](assets/readme-cover.svg)
+![Technopatgrabber cover](assets/readme-cover.svg)
 
-Terminal reader for Technopat headlines.
+Technopat Grabber
 
-## Project route
+`Python`
 
-![Workflow diagram](assets/readme-diagram.svg)
-
-## Run it locally
+## Start here
 
 ```bash
 git clone https://github.com/mertefekurt/TechnopatGrabber.git
@@ -16,16 +14,14 @@ cd TechnopatGrabber
 python3 main.py
 ```
 
-## Notes from the build
-
-- Designed as a focused desktop lab repo.
-- Keeps setup short.
-- Prioritizes readable output over infrastructure.
-
-## Open these first
+## Project map
 
 ```text
 screenshots/  project file
 .gitignore    project file
 main.py       application entry
 ```
+
+## Repository
+
+[Open the source on GitHub →](https://github.com/mertefekurt/TechnopatGrabber)
