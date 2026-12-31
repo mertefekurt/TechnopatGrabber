@@ -1,27 +1,23 @@
-# Technopatgrabber
+# Technopat Grabber
 
-![Technopatgrabber cover](assets/readme-cover.svg)
+Reads the latest news from [Technopat](https://www.technopat.net/haber/) in the terminal.
 
-Technopat Grabber
+![Technopat headlines listed in a terminal](screenshots/SS1.png)
 
-`Python`
-
-## Start here
+## Run
 
 ```bash
 git clone https://github.com/mertefekurt/TechnopatGrabber.git
 cd TechnopatGrabber
-python3 main.py
+python -m pip install requests beautifulsoup4 colorama
+python main.py
 ```
 
-## Project map
+| Key | Action |
+| --- | --- |
+| `n` | Next article |
+| `p` | Previous article |
+| `o` | List all headlines |
+| `q` | Quit |
 
-```text
-screenshots/  project file
-.gitignore    project file
-main.py       application entry
-```
-
-## Repository
-
-[Open the source on GitHub →](https://github.com/mertefekurt/TechnopatGrabber)
+The program reads the site's HTML, so it can stop working when the page layout changes. This is an unofficial project and is not connected to Technopat.
